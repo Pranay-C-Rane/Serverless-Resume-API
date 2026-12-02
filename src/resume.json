@@ -1,0 +1,55 @@
+
+{
+  "personal": {
+    "name": "Your Full Name",
+    "professional_title": "Aspiring Cloud and Software Developer",
+    "email": "your.email@example.com",
+    "phone": "+91-XXXXXXXXXX",
+    "location": "India",
+    "summary": "Technology student passionate about cloud computing, software development, cybersecurity, and machine learning. Interested in building practical applications and scalable cloud-based solutions.",
+    "linkedin": "https://www.linkedin.com/in/your-profile",
+    "github": "https://github.com/Pranay-C-Rane"
+  },
+  "experience": [],
+  "education": [
+    {
+      "institution": "Your College Name",
+      "qualification": "Your Degree / Program",
+      "field": "Your Field of Study",
+      "start_year": "YYYY",
+      "end_year": "YYYY",
+      "status": "Pursuing"
+    }
+  ],
+  "skills": {
+    "programming_languages": [
+      "Python",
+      "Kotlin",
+      "JavaScript"
+    ],
+    "cloud": [
+      "AWS",
+      "Cloud Computing",
+      "Serverless Architecture"
+    ],
+    "databases": [
+      "PostgreSQL",
+      "Amazon DynamoDB"
+    ],
+    "frameworks_and_tools": [
+      "Flask",
+      "FastAPI",
+      "Git",
+      "GitHub",
+      "Android Studio",
+      "Visual Studio Code"
+    ],
+    "other": [
+      "REST API Development",
+      "Machine Learning",
+      "Cloud Security",
+      "API Gateway",
+      "AWS Lambda"
+    ]
+  }
+}
